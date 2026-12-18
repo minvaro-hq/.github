@@ -19,3 +19,5 @@ Free during launch.
 - Examples in Python, Node.js, curl and MCP: [minvaro-examples](https://github.com/minvaro-hq/minvaro-examples)
 - Website: https://minvaro-hq.github.io/
 - All tools on Apify: https://apify.com/minvaro
+
+<!-- profile updated 2026-12-17 -->
